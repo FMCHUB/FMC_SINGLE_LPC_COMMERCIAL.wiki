@@ -4,7 +4,11 @@ This repository is managed by [FMCHUB](http://www.fmchub.com). It provides templ
 
 ## Content
 ### 1. General information
-_commercial grade form factor, variants with regions_
+The commercial grade form factor of an FMC is typically a conduction cooled module with no thermal interfaces. Such an FMC modules has up to three different Regions, which are specified as follows ([[PDF] FMC signle width regions](https://github.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/raw/master/Drawings/FMC_SINGLE_REGIONS.pdf)):
+![FMC Single width regions](https://github.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/raw/master/Drawings/FMC_SINGLE_REGIONS.jpg)
+
+A printed circuit board (PCB) with all three regions looks as follows:
+image
 
 The templates use [Lib_Altium](https://github.com/FMCHUB/Lib_Altium) for ANSI/VITA 57 FMC modules from [FMCHUB](http://www.fmchub.com)
 
