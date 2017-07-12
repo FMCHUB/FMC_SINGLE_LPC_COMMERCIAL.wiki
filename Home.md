@@ -11,22 +11,25 @@ The templates use [Lib_Altium](https://github.com/FMCHUB/Lib_Altium) for ANSI/VI
 ### 2. PCB templates:
 
 ***
-**2.1 Region 2**
+**2.1 FMC Template (Commercial grade, LPC) with Region 2**
 ![FMC Template, Commercial grade, LPC, Region 2](https://raw.githubusercontent.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/master/Drawings/FMC_SINGLE_LPC_R2_COMMERCIAL_AIR_COOLED_PCB_Prints.jpg)
 
-    description
+[[PDF] FMC Template (Commercial grade, LPC) with Region 2 - PCB Prints](https://github.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/raw/master/Drawings/FMC_SINGLE_LPC_R2_COMMERCIAL_AIR_COOLED_PCB_Prints.pdf)
 
-**2.2 Region 2 3**
+
+**2.2 FMC Template (Commercial grade, LPC) with Region 2 3**
 ![FMC Template, Commercial grade, LPC, Region 2 3](https://raw.githubusercontent.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/master/Drawings/FMC_SINGLE_LPC_R2R3_COMMERCIAL_AIR_COOLED_PCB_Prints.jpg)
 
-    description
+[[PDF] FMC Template (Commercial grade, LPC) with Region 2 3 - PCB Prints](https://github.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/raw/master/Drawings/FMC_SINGLE_LPC_R2R3_COMMERCIAL_AIR_COOLED_PCB_Prints.pdf)
 
-**2.3 Region 1 2**
+
+**2.3 FMC Template (Commercial grade, LPC) with Region 1 2**
 ![FMC Template, Commercial grade, LPC, Region 1 2](https://raw.githubusercontent.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/master/Drawings/FMC_SINGLE_LPC_R1R2_COMMERCIAL_AIR_COOLED_PCB_Prints.jpg)
 
-    description
+[[PDF] FMC Template (Commercial grade, LPC) with Region 1 2 - PCB Prints](https://github.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/raw/master/Drawings/FMC_SINGLE_LPC_R1R2_COMMERCIAL_AIR_COOLED_PCB_Prints.pdf)
+
 
 **2.4 Region 1 2 3**
 ![FMC Template, Commercial grade, LPC, Region 1 2 3](https://raw.githubusercontent.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/master/Drawings/FMC_SINGLE_LPC_R1R2R3_COMMERCIAL_AIR_COOLED_PCB_Prints.jpg)
 
-    description
+[[PDF] FMC Template (Commercial grade, LPC) with Region 1 2 3 - PCB Prints](https://github.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/raw/master/Drawings/FMC_SINGLE_LPC_R1R2R3_COMMERCIAL_AIR_COOLED_PCB_Prints.pdf)
