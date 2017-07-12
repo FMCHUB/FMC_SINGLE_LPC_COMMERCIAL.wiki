@@ -1,4 +1,6 @@
-# Single Width FMC Template with low-pin count (LPC) connector, commercial grade mounting
+# Single Width FMC Template with
+# Low-Pin Count (LPC) connector
+## Commercial Grade Mounting
 This repository is managed by [FMCHUB](http://www.fmchub.com). It provides templates for printed circuit boards (PCB) according to ANSI/VITA 57 FPGA Mezzanine Card (FMC) Standard with Altium Designer.
 ## Content
 ### 1. General information
