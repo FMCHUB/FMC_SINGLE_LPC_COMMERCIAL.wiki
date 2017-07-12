@@ -8,7 +8,7 @@ The commercial grade form factor of an FMC is typically a conduction cooled modu
 ![FMC Single width regions](https://github.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/raw/master/Drawings/FMC_SINGLE_REGIONS.jpg)
 
 A printed circuit board (PCB) with all three regions looks as follows:
-image
+![FMC single width template with regions 1, 2, and 3](https://github.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/raw/master/Drawings/FMC_SINGLE_LPC_R1R2R3_COMMERCIAL_AIR_COOLED_LOGO.jpg)
 
 The templates use [Lib_Altium](https://github.com/FMCHUB/Lib_Altium) for ANSI/VITA 57 FMC modules from [FMCHUB](http://www.fmchub.com)
 
