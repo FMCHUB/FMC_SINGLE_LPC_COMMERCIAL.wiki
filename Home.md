@@ -4,7 +4,7 @@ This repository is managed by [FMCHUB](http://www.fmchub.com). It provides templ
 
 ## Content
 ### 1. General information
-The commercial grade form factor of an FMC is typically a conduction cooled module with no thermal interfaces. Such an FMC module has up to three different regions, which are specified as follows ([[PDF] FMC single width regions](https://github.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/raw/master/Drawings/FMC_SINGLE_REGIONS.pdf)):
+The commercial grade form factor of an FMC is typically an air cooled module with no thermal interfaces. Such an FMC module has up to three different regions, which are specified as follows ([[PDF] FMC single width regions](https://github.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/raw/master/Drawings/FMC_SINGLE_REGIONS.pdf)):
 ![FMC Single width regions](https://github.com/FMCHUB/FMC_SINGLE_LPC_COMMERCIAL/raw/master/Drawings/FMC_SINGLE_REGIONS.jpg)
 
 A printed circuit board (PCB) with all three regions looks as follows:
